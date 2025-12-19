@@ -1,0 +1,14 @@
+import streamlit as st
+import pandas as pd
+
+st.set_page_config(page_title="AI Sales Forecasting Dashboard")
+
+st.title("📈 AI Sales Forecasting Dashboard")
+
+data = pd.read_csv("../data/sales.csv")
+
+st.subheader("Sales Data")
+st.dataframe(data)
+
+st.subheader("Sales Trend")
+st.line_chart(data.set_index("date"))

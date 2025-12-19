@@ -1,0 +1,15 @@
+# AI Sales Forecasting Dashboard
+
+## Project Description
+This project uses historical sales data to analyze trends and forecast future sales using time series models.
+
+## Folder Structure
+- data/: Sales dataset
+- notebooks/: Model development
+- dashboard/: Streamlit dashboard
+
+## How to Run
+1. Install dependencies:
+   pip install -r requirements.txt
+2. Run dashboard:
+   streamlit run dashboard/app.py
